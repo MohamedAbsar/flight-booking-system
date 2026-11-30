@@ -1,7 +1,14 @@
 # Flight Booking System
 
 Secure REST API for searching flights and booking seats.
-Java 17 · Spring Boot 3 · Spring Security (JWT, role-based) · Spring Data JPA · MySQL · Docker
+
+## Tech Stack
+- **Language:** Java 17 (Java 8 features: Streams, lambdas, Optional, functional interfaces)
+- **Framework:** Spring Boot 3, Spring Data JPA, Spring Security
+- **Auth:** JWT (jjwt), BCrypt, role-based access (USER / ADMIN)
+- **Database:** MySQL 8
+- **Build and deploy:** Maven, Docker, Docker Compose
+- **API docs:** Swagger / OpenAPI
 
 ## Features
 - Register / login, BCrypt password hashing, stateless JWT authentication
