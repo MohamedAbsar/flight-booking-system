@@ -19,6 +19,17 @@ Secure REST API for searching flights and booking seats.
 - Bean validation, centralised error handling (RFC 7807 `ProblemDetail`)
 - Swagger UI at `/swagger-ui.html`
 
+## Screenshots
+
+### Swagger UI
+![Swagger UI](docs/swagger-ui.png)
+
+### Login and JWT token
+![Login response](docs/login-token-response.png)
+
+### Booking a flight
+![Booking response](docs/booking-response.png)
+
 ## Run
 ```bash
 docker compose up --build        # MySQL + app on :8081
